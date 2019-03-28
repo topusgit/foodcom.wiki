@@ -1,7 +1,7 @@
 # What is foodCom?
 
 ***
-
+foodCom is an online base foodlovers community.
 
 # foodCom for whom?
 
