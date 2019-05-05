@@ -1,4 +1,5 @@
-FoodCom is an online based platform for both user and restaurant owner to develop food service among them. In Dhaka city, this android based system is needed for providing both food and service. In this platform we will use 13 functionalities for solving this project. They are :
+# About FoodCom:
+**FoodCom is an online based platform for both user and restaurant owner to develop food service among them. In Dhaka city, this android based system is needed for providing both food and service. In this platform we will use 13 functionalities for solving this project. They are :**
 
 1. Search by area
 2. Search by food item
@@ -12,4 +13,4 @@ FoodCom is an online based platform for both user and restaurant owner to develo
 10. Advertise
 11. Recipes
 12. Top restaurants
-13. Health Issue.
+13. Health Issue.**
