@@ -1,1 +1,0 @@
-FoodCom Bangladesh(FSBD). An online based food community in the Dhaka City.
